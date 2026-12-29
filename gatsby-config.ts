@@ -10,12 +10,12 @@ const config: GatsbyConfig = {
     // See all options: https://github.com/LekoArts/gatsby-themes/blob/main/themes/gatsby-theme-minimal-blog/gatsby-config.mjs
     siteTitle: `mullzhang's page`,
     siteTitleAlt: `mullzhang's page`,
-    siteHeadline: `mullzhang's page`,
+    siteHeadline: `Naoki Maruyama`,
     siteUrl: `https://mullzhang.github.io`,
-    siteDescription: `This page aims to introduce myself`,
+    siteDescription: `Naoki Maruyama, Ph.D., Technical Director at Sigma-i Co., Ltd. Research, articles and projects in quantum annealing and mathematical optimization.`,
     siteImage: `/banner.jpg`,
     siteLanguage: `en`,
-    author: `@lekoarts_de`,
+    author: `@mullzhang`,
   },
   trailingSlash: `always`,
   plugins: [
@@ -35,8 +35,12 @@ const config: GatsbyConfig = {
         ],
         externalLinks: [
           {
-            name: `Twitter`,
-            url: `https://twitter.com/mullzhang`,
+            name: `X`,
+            url: `https://x.com/mullzhang`,
+          },
+          {
+            name: `LinkedIn`,
+            url: `https://www.linkedin.com/in/naoki-maruyama-6479093b7/`,
           },
           {
             name: `GitHub`,
@@ -45,10 +49,6 @@ const config: GatsbyConfig = {
           {
             name: `Notes`,
             url: `https://mullzhang.github.io/notes/`,
-          },
-          {
-            name: `Survey`,
-            url: `https://mullzhang.github.io/survey/`,
           },
         ],
       },
@@ -62,9 +62,9 @@ const config: GatsbyConfig = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `minimal-blog - @lekoarts/gatsby-theme-minimal-blog`,
-        short_name: `minimal-blog`,
-        description: `Typography driven, feature-rich blogging theme with minimal aesthetics. Includes tags/categories support and extensive features for code blocks such as live preview, line numbers, and code highlighting.`,
+        name: `Naoki Maruyama`,
+        short_name: `mullzhang`,
+        description: `Naoki Maruyama, Ph.D., Technical Director at Sigma-i Co., Ltd. Research, articles and projects in quantum annealing and mathematical optimization.`,
         start_url: `/`,
         background_color: `#fff`,
         // This will impact how browsers show your PWA/website
@@ -131,7 +131,7 @@ const config: GatsbyConfig = {
   }
 }`,
             output: `rss.xml`,
-            title: `Minimal Blog - @lekoarts/gatsby-theme-minimal-blog`,
+            title: `Naoki Maruyama`,
           },
         ],
       },

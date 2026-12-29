@@ -1,6 +1,9 @@
 import * as React from "react"
 import type { PageProps } from "gatsby"
-import Layout from "@lekoarts/gatsby-theme-minimal-blog/src/components/layout"
+
+// The theme ships raw TSX that targets its own Theme UI compiler settings.
+const Layout: (props: { children: React.ReactNode, className?: string }) => React.ReactElement =
+  require("@lekoarts/gatsby-theme-minimal-blog/src/components/layout").default
 
 const NotFound = (_props: PageProps) => (
   <Layout>
